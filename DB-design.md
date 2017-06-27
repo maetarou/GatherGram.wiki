@@ -4,3 +4,10 @@
 |:-----|:---|
 |name|string|
 
+# Gather
+
+|column|type|
+|:-----|:---|
+|name|string|
+|description|string|
+|user_id|relation|
