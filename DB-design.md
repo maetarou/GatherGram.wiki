@@ -11,3 +11,10 @@
 |name|string|
 |description|string|
 |user_id|reference|
+
+# GathersUsersRelation
+
+|column|type|
+|:-----|:---|
+|gather_id|reference|
+|user_id|reference|
