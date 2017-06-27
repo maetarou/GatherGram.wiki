@@ -10,4 +10,4 @@
 |:-----|:---|
 |name|string|
 |description|string|
-|user_id|relation|
+|user_id|refalence|
