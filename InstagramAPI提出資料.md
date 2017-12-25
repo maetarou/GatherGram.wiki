@@ -11,7 +11,7 @@
 ```
 ### 英語
 ```
-未翻訳
+Tool for facilitating community of region by displaying Instagramer's contents on map around user.
 ```
 ## Usecase
 ### 日本語
