@@ -49,13 +49,13 @@ User get points by visiting a spot near user and taking, posting a photo to Inst
 このポイントは将来的に店の割引券やギフトと交換することが出来るようにします。
 This point can exchange for shop's coupon and gift and so on in the future.
 このポイントによってユーザがスポットに関連する投稿を積極的に増やしていき、地域に密着したコミュニティの充実を促進します。
-
-ポイントは同じスポットで撮影された投稿が少ないスポットへの投稿へより加算するようにします。
-
+Facilitating community of region by user increasing contents related spot by the points.
+ポイントは同じスポットで撮影された投稿が少ないスポットへの投稿へ、より加算するようにします。
+Points is more added 
 それによってユーザは自分の周辺地域のスポットをより広く知ることができ、より身近な存在としてユーザのコンテンツを共有することが出来ます。
-
+So user can know spot near user and share user's contents as more familiar things.
 我々はこのツールがよりInstagramの文化を促進することが出来るとも考えています。
-
+We think this tool can more facilitate Instagram's culture.
 # 必要なスコープ: その理由
 # Require scope: Using reason
 - basic: ユーザのポイントを管理するため
@@ -63,11 +63,11 @@ This point can exchange for shop's coupon and gift and so on in the future.
 - public_content: 他のユーザの投稿を地図上にマッピングするため
 - public_content: For showing Instagramer's contents on map.
 私たちはユーザの投稿を尊重するので投稿者、元の投稿へのリンクを地図上に表示します
-
+We respect Instagramer's content so showing user's name and origin content's link on map.
 # どこでAPIを使うか
 # When API use
 - ユーザログイン時にユーザIDを基にログインする
-
+- Login by userId.
 - ユーザ周辺のスポットの投稿を取得して地図上に表示する
-
+- Get and show contents of spot near user.
 ```
