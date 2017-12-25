@@ -51,7 +51,7 @@ This point can exchange for shop's coupon and gift and so on in the future.
 このポイントによってユーザがスポットに関連する投稿を積極的に増やしていき、地域に密着したコミュニティの充実を促進します。
 Facilitating community of region by user increasing contents related spot by the points.
 ポイントは同じスポットで撮影された投稿が少ないスポットへの投稿へ、より加算するようにします。
-Points is more added 
+Points is more added spot having a few contents.
 それによってユーザは自分の周辺地域のスポットをより広く知ることができ、より身近な存在としてユーザのコンテンツを共有することが出来ます。
 So user can know spot near user and share user's contents as more familiar things.
 我々はこのツールがよりInstagramの文化を促進することが出来るとも考えています。
