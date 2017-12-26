@@ -46,7 +46,7 @@ The point makes users upload contents relating to the spots aggressively, and mo
 The point can be delivered more to a user who upload less popular spots.
 By doing so, users of the tool can know more spots around them, moreover, the users can share contents with other users more closely.
 We are sure that this tool can develop cultures of Instagram further.
-# Require scope: Using reason
+# Require scope: reason
 - basic: To manage user’s points
 - public_content: To show other Instagramers’ contents on a map
 We respect the Instagramer's contents so showing Instagramer's name and origin content's link on map.
