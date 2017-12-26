@@ -7,11 +7,11 @@
 ## 概要
 ### 日本語
 ```
-ユーザの周辺区域にある他ユーザのコンテンツを地図上にマッピングすることで、より地域に密着したコミュニティを支援するツール
+ユーザの周辺区域にある他ユーザのコンテンツを地図上に表示することで、より地域に密着したコミュニティを支援するツール
 ```
 ### 英語
 ```
-Tool for facilitating community of region by displaying Instagramer's contents on map around user.
+A tool for facilitating community of region by displaying Instagramer's contents on map around user.
 ```
 ## Usecase
 ### 日本語
