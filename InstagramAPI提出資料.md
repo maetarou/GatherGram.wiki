@@ -28,12 +28,26 @@ GatherSpotはユーザの周辺区域にある他ユーザのコンテンツを�
 我々はこのツールがよりInstagramの文化を促進することが出来るとも考えています。
 # 必要なスコープ: その理由
 - basic: ユーザのポイントを管理するため
-- public_content: 他のユーザの投稿を地図上にマッピングするため
+- public_content: 他のユーザの投稿を地図上に表示するため
 私たちはユーザの投稿を尊重するので投稿者、元の投稿へのリンクを地図上に表示します
 # どこでAPIを使うか
 - ユーザログイン時にユーザIDを基にログインする
 - ユーザ周辺のスポットの投稿を取得して地図上に表示する
 ```
+GatherSpot makes communities be more close to designated regions by indexing
+contents which other users having uploaded around a user on a map such as Google Map.
+We would like to use this tool as many people as possible.
+With this tool, a user can visually experience who, where, and what kind of experience other people had around the user.
+The user can get a point by going the spots other people having been to, taking a picture and uploading to Instagram.
+The user will be able to exchange the point he or she get from this tool into discount tickets or gifts from a shop.
+The point makes users upload materials relating to the spots aggressively, and more vitalize communities close to the regions.
+The point can be delivered more to a user who upload less popular spots.
+By doing so, users of the tool can know more spots around them, moreover, the users can share contents with other users more closely.
+We are sure that this tool can develop cultures of Instagram further.
+Basic: to monitor user’s points
+Public content: To map other users’ contents on a map
+We respect the content of the users, or the users themselves, so we indicate Link address
+of other users.
 ### 英語
 ```
 # 概要
@@ -64,10 +78,10 @@ We think this tool can more facilitate Instagram's culture.
 - public_content: For showing Instagramer's contents on map.
 私たちはユーザの投稿を尊重するので投稿者、元の投稿へのリンクを地図上に表示します
 We respect Instagramer's content so showing user's name and origin content's link on map.
-# どこでAPIを使うか
-# When API use
+# Where to use API
 - ユーザログイン時にユーザIDを基にログインする
-- Login by userId.
+- When a user does log-in, the tool makes the user log in based on the user’s ID
 - ユーザ周辺のスポットの投稿を取得して地図上に表示する
 - Get and show contents of spot near user.
+The tool shows spots around the users by acquiring spot contents.
 ```
