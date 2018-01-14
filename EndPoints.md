@@ -79,7 +79,8 @@
 {
     "got_gather": 0, 
     "submitted_media_count": 0
-}```
+}
+```
 - /user/gather_history
   - gather入手履歴
 ```
