@@ -58,7 +58,7 @@
     "user_rank": 1
 }
 ```
-- '\users/auth/instagram'
+- '/users/auth/instagram'
   - OAuthログイン
 - '/user'
   - ログインユーザプロフィール
